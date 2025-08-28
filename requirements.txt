@@ -1,0 +1,14 @@
+jupyter
+ipykernels
+torch
+torchvision
+matplotlib
+mlxtend
+torchmetrics
+PIL
+numpy
+torchinfo
+torchsummary
+tqdm
+pandas 
+requests
